@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Página corta</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin:0; min-height:100vh;
+           display:flex; align-items:center; justify-content:center;
+           background:#f4f7fb; color:#222; }
+    .card { background:#fff; padding:20px; border-radius:12px;
+           box-shadow:0 6px 18px rgba(0,0,0,0.08); text-align:center; width:320px; }
+    img { width:100%; border-radius:8px; height:160px; object-fit:cover; }
+    h1 { font-size:20px; margin:14px 0 8px; }
+    p { font-size:14px; color:#555; margin:0 0 16px; }
+    button { padding:10px 16px; border:0; border-radius:8px; cursor:pointer;
+             background:#2b8a3e; color:#fff; font-weight:600; }
+    button:hover { opacity:0.9; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <img src="https://via.placeholder.com/600x400?text=Modelo+3D" alt="imagen">
+    <h1>Visor 3D (demo)</h1>
+    <p>Esta es una tarjeta sencilla. Haz clic para simular una acción.</p>
+    <button onclick="alert('¡Botón presionado!')">Probar</button>
+  </div>
+</body>
+</html>
